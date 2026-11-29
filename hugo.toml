@@ -88,8 +88,8 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
 
 [[params.libs]]
   name = "localshare"
-  version = "v0.1.0"
-  what = "Serves a disk image or an unlocked container over loopback SMB with a **fresh account per share**, and mounts it with no dialog. **Three exFAT images mounted at once on macOS in about 0.8 s each** (loaded machine, not a benchmark). The password is never a string and is wiped after handover."
+  version = "v0.2.0"
+  what = "Serves a disk image or an unlocked container over loopback SMB with a **fresh account per share**, and mounts it with no dialog. **Three exFAT images mounted at once on macOS in about 0.8 s each** (loaded machine, not a benchmark). `Reveal` opens the mount in the file manager. The password is never a string: `RevealPassword` lends a copy that is wiped on return."
 
 # The hero's buttons, rendered by landingkit's cta.html in the kit's order.
 [[params.cta]]
