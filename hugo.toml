@@ -86,6 +86,11 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   version = "v0.1.2"
   what = "Mounts an SMB share in the operating system's file manager with **no password dialog**, and unmounts it. A small pure-Go facade over go-macos/netfs (macOS, a volume in the Finder), go-freedesktop/gvfs (GNOME Files) and go-mswin/win32 (a Windows drive letter). **Measured live on macOS, on Linux (Ubuntu 24.04, a headless gvfs session) and on Windows 11 (as a standard user and as an administrator)**; not measured: a real GNOME desktop session, and the drive letter's appearance in Explorer's \"This PC\". Used by go-theca/theca `serve --mount`."
 
+[[params.libs]]
+  name = "localshare"
+  version = "v0.1.0"
+  what = "Serves a disk image or an unlocked container over loopback SMB with a **fresh account per share**, and mounts it with no dialog. **Three exFAT images mounted at once on macOS in about 0.8 s each** (loaded machine, not a benchmark). The password is never a string and is wiped after handover."
+
 # The hero's buttons, rendered by landingkit's cta.html in the kit's order.
 [[params.cta]]
   kind  = "docs"
